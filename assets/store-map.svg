@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+  <title id="title">企银管家门店位置地图</title>
+  <desc id="desc">新疆乌鲁木齐市沙依巴克区高铁北一路489号，福建大厦附近的专业金融服务风格地图。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8fb"/>
+      <stop offset=".56" stop-color="#eef5f4"/>
+      <stop offset="1" stop-color="#faf7ef"/>
+    </linearGradient>
+    <linearGradient id="mainRoad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8d16d"/>
+      <stop offset=".5" stop-color="#f1a72e"/>
+      <stop offset="1" stop-color="#e68f1f"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16898b"/>
+      <stop offset="1" stop-color="#08484f"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#172033" flood-opacity=".16"/>
+    </filter>
+    <filter id="pinShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#063f45" flood-opacity=".32"/>
+    </filter>
+    <pattern id="grid" width="82" height="82" patternUnits="userSpaceOnUse">
+      <path d="M82 0H0V82" fill="none" stroke="#cfdae5" stroke-width="1.2" opacity=".55"/>
+    </pattern>
+    <style>
+      .label{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-weight:800;letter-spacing:0;fill:#58677c}
+      .roadText{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-weight:900;letter-spacing:0;fill:#263b55}
+      .small{font-size:27px}
+      .medium{font-size:34px}
+      .large{font-size:42px}
+      .tiny{font-size:24px}
+    </style>
+  </defs>
+
+  <rect width="1440" height="820" rx="28" fill="url(#bg)"/>
+  <rect width="1440" height="820" rx="28" fill="url(#grid)" opacity=".72"/>
+
+  <path d="M-40 256 C224 274 438 291 653 304 C894 319 1126 323 1482 338" fill="none" stroke="#fff" stroke-width="88" stroke-linecap="round"/>
+  <path d="M-40 256 C224 274 438 291 653 304 C894 319 1126 323 1482 338" fill="none" stroke="#ccd7e2" stroke-width="3"/>
+  <path d="M-36 352 C248 368 484 387 728 405 C940 421 1168 424 1485 415" fill="none" stroke="#fff" stroke-width="84" stroke-linecap="round"/>
+  <path d="M-36 352 C248 368 484 387 728 405 C940 421 1168 424 1485 415" fill="none" stroke="#ccd7e2" stroke-width="3"/>
+  <path d="M-55 646 C234 649 463 645 716 640 C957 635 1168 618 1482 613" fill="none" stroke="#fff" stroke-width="82" stroke-linecap="round"/>
+  <path d="M-55 646 C234 649 463 645 716 640 C957 635 1168 618 1482 613" fill="none" stroke="#ccd7e2" stroke-width="3"/>
+
+  <path d="M525 -40 C540 130 546 262 553 420 C560 560 570 704 585 866" fill="none" stroke="#fff" stroke-width="88" stroke-linecap="round"/>
+  <path d="M525 -40 C540 130 546 262 553 420 C560 560 570 704 585 866" fill="none" stroke="#cad6e2" stroke-width="3"/>
+
+  <path d="M928 -70 C961 104 980 258 1001 405 C1028 585 1050 705 1088 890" fill="none" stroke="#fff7e4" stroke-width="132"/>
+  <path d="M948 -70 C981 104 1000 258 1021 405 C1048 585 1070 705 1108 890" fill="none" stroke="url(#mainRoad)" stroke-width="94"/>
+  <path d="M901 -70 C934 104 953 258 974 405 C1001 585 1023 705 1061 890" fill="none" stroke="#fff" stroke-width="15" opacity=".82"/>
+
+  <rect x="148" y="92" width="336" height="188" rx="18" fill="#ffffff" opacity=".74" stroke="#cfd9e5" stroke-width="2"/>
+  <rect x="140" y="560" width="352" height="178" rx="18" fill="#ffffff" opacity=".78" stroke="#cfd9e5" stroke-width="2"/>
+  <rect x="1062" y="156" width="302" height="200" rx="18" fill="#ffffff" opacity=".78" stroke="#cfd9e5" stroke-width="2"/>
+  <rect x="1052" y="526" width="314" height="184" rx="18" fill="#ffffff" opacity=".74" stroke="#cfd9e5" stroke-width="2"/>
+
+  <path d="M558 260 L885 258 Q902 258 906 276 L956 546 Q960 570 937 578 L612 574 Q592 574 589 553 L540 296 Q536 272 558 260Z" fill="#187b7d" opacity=".18" stroke="#16787c" stroke-width="4"/>
+  <path d="M611 308 L849 307 Q866 307 869 324 L902 512 Q906 534 884 537 L646 535 Q627 535 624 516 L592 331 Q588 312 611 308Z" fill="#ffffff" opacity=".18" stroke="#0b5960" stroke-opacity=".25" stroke-width="2"/>
+
+  <rect x="68" y="52" width="326" height="68" rx="18" fill="#fff" filter="url(#softShadow)"/>
+  <path d="M105 82a17 17 0 1 0 34 0a17 17 0 0 0-34 0Z" fill="none" stroke="#0e5b62" stroke-width="5"/>
+  <circle cx="122" cy="82" r="5" fill="#0e5b62"/>
+  <text x="158" y="92" class="roadText medium">高铁北一路 489 号</text>
+
+  <rect x="205" y="156" width="154" height="56" rx="16" fill="#fff" opacity=".9"/>
+  <text x="236" y="194" class="label small">高铁新城</text>
+  <rect x="174" y="640" width="212" height="56" rx="16" fill="#fff" opacity=".9"/>
+  <text x="218" y="678" class="label small">新疆交投大厦</text>
+  <rect x="1110" y="194" width="218" height="64" rx="18" fill="#fff" opacity=".9"/>
+  <text x="1144" y="236" class="label small">酒店及交通服务区</text>
+  <rect x="682" y="438" width="144" height="58" rx="18" fill="#fff" filter="url(#softShadow)"/>
+  <text x="704" y="477" class="roadText small" fill="#0b5960">福建大厦</text>
+
+  <text x="715" y="690" class="roadText large">荣盛四街</text>
+  <text x="170" y="320" class="roadText large">荣盛五街</text>
+  <g transform="translate(536 430) rotate(86)">
+    <text class="roadText medium">高铁北一路</text>
+  </g>
+  <g transform="translate(982 286) rotate(78)">
+    <text class="roadText large">西环高架路</text>
+  </g>
+
+  <g filter="url(#pinShadow)">
+    <path d="M761 102 C715 102 678 139 678 185 C678 249 761 320 761 320 C761 320 844 249 844 185 C844 139 807 102 761 102Z" fill="url(#pin)" stroke="#fff" stroke-width="8"/>
+    <path d="M734 217h54M742 217v-44l19-11l19 11v44M752 217v-20h18v20M750 182h.01M761 182h.01M772 182h.01" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="420" y="252" width="660" height="132" rx="18" fill="#fff" stroke="#e4ad43" stroke-width="2"/>
+    <text x="454" y="310" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-size="38" font-weight="900" fill="#0b474d">企银管家</text>
+    <text x="454" y="354" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="800" fill="#647086">新疆乌鲁木齐市沙依巴克区高铁北一路489号</text>
+  </g>
+
+  <g transform="translate(1134 638)">
+    <rect x="0" y="0" width="166" height="54" rx="15" fill="#fff" opacity=".92"/>
+    <circle cx="31" cy="27" r="13" fill="#e68f1f"/>
+    <path d="M23 27h16M31 19v16" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <text x="56" y="36" class="label tiny" fill="#e68f1f">周边配套</text>
+  </g>
+  <rect x="0" y="0" width="1440" height="820" rx="28" fill="none" stroke="#d8e2ed" stroke-width="3"/>
+</svg>
